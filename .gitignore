@@ -1,0 +1,54 @@
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+~$*
+
+# Experiment outputs and generated figures
+results_imgs/
+outputs/
+runs/
+logs/
+figures/generated/
+*.zip
+
+# Large datasets and derived data
+data/
+*.npy
+*.npz
+*.h5
+*.hdf5
+
+# Model checkpoints and fitted preprocessing artifacts
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.pkl
+*.joblib
